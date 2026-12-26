@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=PDF Viewer
+Name[cs]=PDF
+Comment=Read PDF documents
+Comment[cs]=Čtení dokumentů PDF
+Keywords=document;read;print;
+Keywords[cs]=dokument;čtení;tisk;
+Icon=application-pdf
+Exec=leven-pdf %U
+MimeType=application/pdf;
+Categories=Qt;Office;Viewer;
+StartupNotify=true
