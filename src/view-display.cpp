@@ -36,7 +36,7 @@ ViewDisplay::ViewDisplay(QQuickItem *owner)
     setClip(true);
     setAcceptedMouseButtons(Qt::LeftButton | Qt::RightButton | Qt::MiddleButton);
     setAcceptHoverEvents(true);
-    m_offset.setEasingCurve(QEasingCurve::OutCubic);
+    m_offset.setEasingCurve(QEasingCurve::OutQuad);
     connect(&m_offset, &QVariantAnimation::valueChanged, this, [this](const QVariant &v) {
         if (m_doc && m_offset.state() == QAbstractAnimation::Running) {
             const QPointF p = v.toPointF();
