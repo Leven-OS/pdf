@@ -2,6 +2,8 @@
 
 Reads PDF documents. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Pdf](docs/screenshot.png)
+
 ## What it does
 - Page previews and outline, search in the document
 - Presentation mode, dark pages, printing
