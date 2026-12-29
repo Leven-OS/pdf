@@ -2,6 +2,8 @@
 
 Reads PDF documents. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Pdf](docs/screenshot.png)
+
 ## What it does
 - Page previews and outline, search in the document
 - Presentation mode, dark pages, printing
@@ -18,6 +20,15 @@ Translations are in `translations/` folders; texts in code are English.
 
 ## Depends on
 [design](https://github.com/Leven-OS/design) (elements and colours), [platform](https://github.com/Leven-OS/platform) (build recipes).
+
+## Install
+Ubuntu 26.04. Download `leven-pdf` from [Releases](https://github.com/Leven-OS/pdf/releases) and `leven-design` from [design](https://github.com/Leven-OS/design/releases), then:
+
+```bash
+sudo apt install ./leven-design_*.deb ./leven-pdf_*.deb
+```
+
+Flatpak: not yet: it would work, but the Poppler library it needs is not in the Flatpak runtime and is not bundled yet.
 
 ## Build and test
 Ubuntu 26.04 with Qt 6 and KF6.
